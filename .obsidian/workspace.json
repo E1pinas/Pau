@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "e9bd771fbf41b7c6",
+        "id": "a9491acfa7aa0814",
         "type": "tabs",
         "children": [
           {
-            "id": "65a153a264050b90",
+            "id": "c435fa2857345883",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -182,11 +182,15 @@
       "daily-notes:Abrir la nota de hoy": false,
       "templates:Insertar plantilla": false,
       "command-palette:Abrir paleta de comandos": false,
-      "bases:Crear nueva base": false
+      "bases:Crear nueva base": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "65a153a264050b90",
+  "active": "c435fa2857345883",
   "lastOpenFiles": [
+    "Matemáticas/01 - Aritmética/Teoría y fundamentos/14 - Regla de tres.md",
+    "Matemáticas.md",
+    "Matemáticas/01 - Aritmética/Teoría y fundamentos/01 - Operaciones básicas.md",
     "Matemáticas/01 - Aritmética/Errores frecuentes.md",
     "Matemáticas/01 - Aritmética/Trucos y atajos.md",
     "Matemáticas/01 - Aritmética/Métodos de resolución.md",
@@ -196,7 +200,6 @@
     "Matemáticas/01 - Aritmética/Teoría y fundamentos/17 - Problemas de aplicación.md",
     "Matemáticas/01 - Aritmética/Teoría y fundamentos/16 - Aproximaciones y redondeo.md",
     "Matemáticas/01 - Aritmética/Teoría y fundamentos/15 - Notación científica.md",
-    "Matemáticas/01 - Aritmética/Teoría y fundamentos/14 - Regla de tres.md",
     "Matemáticas/01 - Aritmética/Teoría y fundamentos/13 - Razones y proporciones.md",
     "Matemáticas/01 - Aritmética/Teoría y fundamentos/12 - Porcentajes.md",
     "Matemáticas/01 - Aritmética/Teoría y fundamentos/11 - Raíces y radicales.md",
@@ -209,12 +212,10 @@
     "Matemáticas/01 - Aritmética/Teoría y fundamentos/04 - Propiedades de las operaciones.md",
     "Matemáticas/01 - Aritmética/Teoría y fundamentos/03 - Números negativos y ley de los signos.md",
     "Matemáticas/01 - Aritmética/Teoría y fundamentos/02 - Jerarquía de operaciones.md",
-    "Matemáticas/01 - Aritmética/Teoría y fundamentos/01 - Operaciones básicas.md",
     "Matemáticas/01 - Aritmética/Aritmética.md",
     "Matemáticas/01 - Aritmética/Teoría y fundamentos",
     "Matemáticas/01 - Aritmética",
     "Matemáticas",
-    "AGENTS.md",
-    "Prueba ChatGPT.md"
+    "AGENTS.md"
   ]
 }

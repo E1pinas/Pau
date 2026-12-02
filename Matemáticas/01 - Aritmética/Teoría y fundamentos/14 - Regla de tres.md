@@ -1,4 +1,4 @@
-﻿# 14 - Regla de tres
+# 14 - Regla de tres
 
 > [!abstract] Objetivo
 > Resolución de proporcionalidad directa e inversa y análisis de condiciones.
