@@ -1,1 +1,0 @@
-﻿Integración completada correctamente
