@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Matemáticas/01 - Aritmética/Teoría y fundamentos/01 - Operaciones básicas.md",
+                "file": "Matemáticas/01 - Aritmética/Teoría y fundamentos/06 - Mínimo común múltiplo.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "01 - Operaciones básicas"
+              "title": "06 - Mínimo común múltiplo"
             }
           }
         ]
@@ -188,9 +188,14 @@
   },
   "active": "c435fa2857345883",
   "lastOpenFiles": [
-    "Matemáticas/01 - Aritmética/Teoría y fundamentos/14 - Regla de tres.md",
-    "Matemáticas.md",
     "Matemáticas/01 - Aritmética/Teoría y fundamentos/01 - Operaciones básicas.md",
+    "Matemáticas/01 - Aritmética/Teoría y fundamentos/07 - Máximo común divisor.md",
+    "Matemáticas/01 - Aritmética/Teoría y fundamentos/06 - Mínimo común múltiplo.md",
+    "archivo.md",
+    "Lee esto codex.md",
+    "codex lee esto",
+    "Matemáticas.md",
+    "Matemáticas/01 - Aritmética/Teoría y fundamentos/14 - Regla de tres.md",
     "Matemáticas/01 - Aritmética/Errores frecuentes.md",
     "Matemáticas/01 - Aritmética/Trucos y atajos.md",
     "Matemáticas/01 - Aritmética/Métodos de resolución.md",
@@ -206,16 +211,12 @@
     "Matemáticas/01 - Aritmética/Teoría y fundamentos/10 - Potencias.md",
     "Matemáticas/01 - Aritmética/Teoría y fundamentos/09 - Números decimales.md",
     "Matemáticas/01 - Aritmética/Teoría y fundamentos/08 - Fracciones.md",
-    "Matemáticas/01 - Aritmética/Teoría y fundamentos/07 - Máximo común divisor.md",
-    "Matemáticas/01 - Aritmética/Teoría y fundamentos/06 - Mínimo común múltiplo.md",
     "Matemáticas/01 - Aritmética/Teoría y fundamentos/05 - Divisibilidad y números primos.md",
     "Matemáticas/01 - Aritmética/Teoría y fundamentos/04 - Propiedades de las operaciones.md",
     "Matemáticas/01 - Aritmética/Teoría y fundamentos/03 - Números negativos y ley de los signos.md",
     "Matemáticas/01 - Aritmética/Teoría y fundamentos/02 - Jerarquía de operaciones.md",
-    "Matemáticas/01 - Aritmética/Aritmética.md",
     "Matemáticas/01 - Aritmética/Teoría y fundamentos",
     "Matemáticas/01 - Aritmética",
-    "Matemáticas",
-    "AGENTS.md"
+    "Matemáticas"
   ]
 }
